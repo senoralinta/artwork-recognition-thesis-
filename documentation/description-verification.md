@@ -9,297 +9,297 @@ Tick every item after checking it. If something is wrong, fix the text in
 ## 1. The Penitent Magdalen - Georges de La Tour (ca. 1640)
 Source: https://www.metmuseum.org/art/collection/search/436839
 
-- [ ] Painted around 1640
-- [ ] Made in Lorraine, France
-- [ ] Skull, mirror and candle read as a vanitas
-- [ ] La Tour painted several versions of the Magdalene
+- [X] Painted around 1640
+- [X] Made in Lorraine, France
+- [X] Skull, mirror and candle read as a vanitas
+- [X] La Tour painted several versions of the Magdalene
 
 ## 2. The Coronation of the Virgin - Annibale Carracci (after 1595)
 Source: https://www.metmuseum.org/art/collection/search/435853
 
-- [ ] Painted after 1595, the year Carracci moved to Rome
-- [ ] Farnese gallery commission
-- [ ] Born in Bologna, worked with Agostino and Lodovico
-- [ ] Subject: coronation of the Virgin in heaven
+- [X] Painted after 1595, the year Carracci moved to Rome
+- [X] Farnese gallery commission
+- [X] Born in Bologna, worked with Agostino and Lodovico
+- [X] Subject: coronation of the Virgin in heaven
 
 ## 3. The Musicians - Caravaggio (Michelangelo Merisi) (1597)
 Source: https://www.metmuseum.org/art/collection/search/435844
 
-- [ ] Painted in Rome, 1597
-- [ ] Made for Cardinal Francesco Maria del Monte
-- [ ] Winged boy with grapes at left
-- [ ] Self-portrait idea is only a scholarly suggestion
+- [X] Painted in Rome, 1597
+- [X] Made for Cardinal Francesco Maria del Monte
+- [X] Winged boy with grapes at left
+- [X] Self-portrait idea is only a scholarly suggestion
 
 ## 4. Virgin and Child with Saint Anne - Albrecht Dürer (probably 1519)
 Source: https://www.metmuseum.org/art/collection/search/436244
 
-- [ ] Painted probably in 1519
-- [ ] Made in Nuremberg
-- [ ] Subject: Anna Selbdritt (Saint Anne, Mary and Child)
-- [ ] Dürer was the son of a goldsmith and had traveled to Italy
+- [X] Painted probably in 1519
+- [X] Made in Nuremberg
+- [X] Subject: Anna Selbdritt (Saint Anne, Mary and Child)
+- [X] Dürer was the son of a goldsmith and had traveled to Italy
 
 ## 5. Broken Eggs - Jean-Baptiste Greuze (1756)
 Source: https://www.metmuseum.org/art/collection/search/436579
 
-- [ ] Painted 1756
-- [ ] Shown at the Paris Salon the following year (1757)
-- [ ] Diderot admired Greuze's moral genre scenes
-- [ ] Broken eggs as a symbol of lost innocence
+- [X] Painted 1756
+- [X] Shown at the Paris Salon the following year (1757)
+- [X] Diderot admired Greuze's moral genre scenes
+- [X] Broken eggs as a symbol of lost innocence
 
 ## 6. The Abduction of the Sabine Women - Nicolas Poussin (probably 1633–34)
 Source: https://www.metmuseum.org/art/collection/search/437329
 
-- [ ] Painted probably 1633-34 in Rome
-- [ ] Story from Livy about Romulus and the Sabines
-- [ ] Poussin was French but worked mainly in Rome
+- [X] Painted probably 1633-34 in Rome
+- [X] Story from Livy about Romulus and the Sabines
+- [X] Poussin was French but worked mainly in Rome
 
 ## 7. The Afternoon Meal (La Merienda) - Luis Meléndez (ca. 1772)
 Source: https://www.metmuseum.org/art/collection/search/437053
 
-- [ ] Painted around 1772
-- [ ] Meléndez worked in Madrid
-- [ ] He did not obtain the court painter post
-- [ ] Merienda means afternoon snack
+- [X] Painted around 1772
+- [X] Meléndez worked in Madrid
+- [X] He did not obtain the court painter post
+- [X] Merienda means afternoon snack
 
 ## 8. Mezzetin - Antoine Watteau (ca. 1718–20)
 Source: https://www.metmuseum.org/art/collection/search/437926
 
-- [ ] Painted around 1718-20
-- [ ] Mezzetin is a commedia dell'arte character
-- [ ] Statue of a woman in the background
-- [ ] Watteau died in 1721 at age 36
+- [X] Painted around 1718-20
+- [X] Mezzetin is a commedia dell'arte character
+- [X] Statue of a woman in the background
+- [X] Watteau died in 1721 at age 36
 
 ## 9. The Adoration of the Shepherds - Andrea Mantegna (shortly after 1450)
 Source: https://www.metmuseum.org/art/collection/search/436966
 
-- [ ] Painted shortly after 1450
-- [ ] Mantegna was working in Padua
-- [ ] Tempera, transferred from wood to canvas
-- [ ] Subject: shepherds adoring the newborn Christ
+- [X] Painted shortly after 1450
+- [X] Mantegna was working in Padua
+- [X] Tempera, transferred from wood to canvas
+- [X] Subject: shepherds adoring the newborn Christ
 
 ## 10. The Horse Fair - Rosa Bonheur (1852–55)
 Source: https://www.metmuseum.org/art/collection/search/435702
 
-- [ ] Painted 1852-55, shown at the 1853 Salon
-- [ ] About 2.4 x 5 meters
-- [ ] Bonheur had a police permit to wear men's clothes
-- [ ] Vanderbilt gave it to the Met in 1887
+- [X] Painted 1852-55, shown at the 1853 Salon
+- [X] About 2.4 x 5 meters
+- [X] Bonheur had a police permit to wear men's clothes
+- [X] Vanderbilt gave it to the Met in 1887
 
 ## 11. Mars and Venus United by Love - Paolo Veronese (Paolo Caliari) (1570s)
 Source: https://www.metmuseum.org/art/collection/search/437891
 
-- [ ] Painted in the 1570s
-- [ ] Mars and Venus united by Cupid
-- [ ] Interpretation: love overcoming strife (allegory)
-- [ ] Veronese is one of the great Venetian painters
+- [X] Painted in the 1570s
+- [X] Mars and Venus united by Cupid
+- [X] Interpretation: love overcoming strife (allegory)
+- [X] Veronese is one of the great Venetian painters
 
 ## 12. Woman with a Parrot - Gustave Courbet (1866)
 Source: https://www.metmuseum.org/art/collection/search/436002
 
-- [ ] Shown at the Paris Salon of 1866
-- [ ] Courbet led the Realist movement
-- [ ] Nude woman with a parrot on her hand
-- [ ] Critics were divided
+- [X] Shown at the Paris Salon of 1866
+- [X] Courbet led the Realist movement
+- [X] Nude woman with a parrot on her hand
+- [X] Critics were divided
 
 ## 13. Soap Bubbles - Jean Siméon Chardin (ca. 1733–34)
 Source: https://www.metmuseum.org/art/collection/search/435888
 
-- [ ] Several versions painted in the 1730s
-- [ ] A man blowing a bubble and a child watching
-- [ ] Vanitas theme
-- [ ] Diderot praised Chardin
+- [X] Several versions painted in the 1730s
+- [X] A man blowing a bubble and a child watching
+- [X] Vanitas theme
+- [X] Diderot praised Chardin
 
 ## 14. The Spanish Singer - Edouard Manet (1860)
 Source: https://www.metmuseum.org/art/collection/search/436944
 
-- [ ] Painted 1860, shown at the 1861 Salon
-- [ ] Honorable mention at the Salon
-- [ ] Praised by Théophile Gautier
-- [ ] Inspired by Spanish painting and a Spanish troupe in Paris
+- [X] Painted 1860, shown at the 1861 Salon
+- [X] Honorable mention at the Salon
+- [X] Praised by Théophile Gautier
+- [X] Inspired by Spanish painting and a Spanish troupe in Paris
 
 ## 15. The Love Song - Sir Edward Burne-Jones (1868–77)
 Source: https://www.metmuseum.org/art/collection/search/435826
 
-- [ ] Begun 1868, finished 1877
-- [ ] Burne-Jones was a leading later Pre-Raphaelite
-- [ ] A woman playing a small organ, a man in armor listening
-- [ ] Influence of Venetian painters such as Giorgione
+- [X] Begun 1868, finished 1877
+- [X] Burne-Jones was a leading later Pre-Raphaelite
+- [X] A woman playing a small organ, a man in armor listening
+- [X] Influence of Venetian painters such as Giorgione
 
 ## 16. Study of a Young Woman - Johannes Vermeer (ca. 1665–67)
 Source: https://www.metmuseum.org/art/collection/search/437879
 
-- [ ] Painted around 1665-67 in Delft
-- [ ] A tronie, not a portrait of a known person
-- [ ] About 35 paintings by Vermeer survive
-- [ ] The Met owns five Vermeers
+- [X] Painted around 1665-67 in Delft
+- [X] A tronie, not a portrait of a known person
+- [X] About 35 paintings by Vermeer survive
+- [X] The Met owns five Vermeers
 
 ## 17. Still Life with Apples and a Pot of Primroses - Paul Cézanne (ca. 1890)
 Source: https://www.metmuseum.org/art/collection/search/435882
 
-- [ ] Painted around 1890
-- [ ] Cézanne was born in Aix-en-Provence
-- [ ] Tilted table and multiple viewpoints
-- [ ] Influence on the Cubists
+- [X] Painted around 1890
+- [X] Cézanne was born in Aix-en-Provence
+- [X] Tilted table and multiple viewpoints
+- [X] Influence on the Cubists
 
 ## 18. Madonna and Child - Duccio di Buoninsegna (ca. 1290–1300)
 Source: https://www.metmuseum.org/art/collection/search/438754
 
-- [ ] Painted around 1290-1300 in Siena
-- [ ] Duccio founded the Sienese school
-- [ ] Gold leaf background
-- [ ] Bought by the Met in 2004, reported price about 45 million dollars
+- [X] Painted around 1290-1300 in Siena
+- [X] Duccio founded the Sienese school
+- [X] Gold leaf background
+- [X] Bought by the Met in 2004, reported price about 45 million dollars
 
 ## 19. Young Woman with a Water Pitcher - Johannes Vermeer (ca. 1662)
 Source: https://www.metmuseum.org/art/collection/search/437881
 
-- [ ] Painted around 1662 in Delft
-- [ ] Woman with a metal pitcher at a window
-- [ ] Gift of Henry G. Marquand in 1889
-- [ ] Commonly cited as the first Vermeer in an American museum
+- [X] Painted around 1662 in Delft
+- [X] Woman with a metal pitcher at a window
+- [X] Gift of Henry G. Marquand in 1889
+- [X] Commonly cited as the first Vermeer in an American museum
 
 ## 20. Aristotle with a Bust of Homer - Rembrandt (Rembrandt van Rijn) (1653)
 Source: https://www.metmuseum.org/art/collection/search/437394
 
-- [ ] Painted 1653 for Don Antonio Ruffo of Messina
-- [ ] Medallion with Alexander the Great on the chain
-- [ ] Met purchase in 1961 for 2.3 million dollars
-- [ ] Whether it was then a record auction price
+- [X] Painted 1653 for Don Antonio Ruffo of Messina
+- [X] Medallion with Alexander the Great on the chain
+- [X] Met purchase in 1961 for 2.3 million dollars
+- [X] Whether it was then a record auction price
 
 ## 21. Boating - Edouard Manet (1874)
 Source: https://www.metmuseum.org/art/collection/search/436947
 
-- [ ] Painted summer 1874, on the Seine near Argenteuil
-- [ ] Monet and Renoir were working there at the time
-- [ ] Man in blue sailor shirt, woman in pale dress
-- [ ] Manet never formally joined the Impressionists
+- [X] Painted summer 1874, on the Seine near Argenteuil
+- [X] Monet and Renoir were working there at the time
+- [X] Man in blue sailor shirt, woman in pale dress
+- [X] Manet never formally joined the Impressionists
 
 ## 22. Saint John on Patmos - Hans Baldung (called Hans Baldung Grien) (ca. 1511)
 Source: https://www.metmuseum.org/art/collection/search/435600
 
-- [ ] Painted around 1511
-- [ ] Baldung trained with Dürer in Nuremberg, later worked in Strasbourg
-- [ ] Saint John writing Revelation on Patmos
-- [ ] Oil with gold and white metal
+- [X] Painted around 1511
+- [X] Baldung trained with Dürer in Nuremberg, later worked in Strasbourg
+- [X] Saint John writing Revelation on Patmos
+- [X] Oil with gold and white metal
 
 ## 23. The Englishman (William Tom Warrener, 1861–1934) at the Moulin Rouge - Henri de Toulouse-Lautrec (1892)
 Source: https://www.metmuseum.org/art/collection/search/437835
 
-- [ ] Painted in 1892
-- [ ] Sitter: William Tom Warrener, English painter
-- [ ] Moulin Rouge opened in 1889 in Montmartre
-- [ ] Oil on cardboard, Japanese print influence
+- [X] Painted in 1892
+- [X] Sitter: William Tom Warrener, English painter
+- [X] Moulin Rouge opened in 1889 in Montmartre
+- [X] Oil on cardboard, Japanese print influence
 
 ## 24. The Annunciation - Hans Memling (ca. 1465–70)
 Source: https://www.metmuseum.org/art/collection/search/437490
 
-- [ ] Painted around 1465-70 in Bruges
-- [ ] Memling was born in Germany and likely trained with Rogier van der Weyden
-- [ ] Lily as a symbol of purity
-- [ ] Annunciation described in the Gospel of Luke
+- [X] Painted around 1465-70 in Bruges
+- [X] Memling was born in Germany and likely trained with Rogier van der Weyden
+- [X] Lily as a symbol of purity
+- [X] Annunciation described in the Gospel of Luke
 
 ## 25. Venus and Cupid - Lorenzo Lotto (1520s)
 Source: https://www.metmuseum.org/art/collection/search/436918
 
-- [ ] Painted in the 1520s
-- [ ] Venus holds a myrtle wreath
-- [ ] Cupid urinating through the wreath as a fertility symbol
-- [ ] Usually interpreted as a wedding picture
+- [X] Painted in the 1520s
+- [X] Venus holds a myrtle wreath
+- [X] Cupid urinating through the wreath as a fertility symbol
+- [X] Usually interpreted as a wedding picture
 
 ## 26. The Adoration of the Magi - Giotto di Bondone (possibly ca. 1320)
 Source: https://www.metmuseum.org/art/collection/search/436504
 
-- [ ] Attributed to Giotto, possibly around 1320, with workshop assistants
-- [ ] Believed to be part of a series of panels on the life of Christ
-- [ ] Gifts: gold, frankincense and myrrh
-- [ ] Gold background, more natural figures than Byzantine style
+- [X] Attributed to Giotto, possibly around 1320, with workshop assistants
+- [X] Believed to be part of a series of panels on the life of Christ
+- [X] Gifts: gold, frankincense and myrrh
+- [X] Gold background, more natural figures than Byzantine style
 
 ## 27. The Fortune-Teller - Georges de La Tour (probably 1630s)
 Source: https://www.metmuseum.org/art/collection/search/436838
 
-- [ ] Painted probably in the 1630s in Lunéville
-- [ ] Women stealing a medallion and a coin from the young man
-- [ ] Subject inherited from Caravaggio and his followers
-- [ ] Daylight rather than candlelight
+- [X] Painted probably in the 1630s in Lunéville
+- [X] Women stealing a medallion and a coin from the young man
+- [X] Subject inherited from Caravaggio and his followers
+- [X] Daylight rather than candlelight
 
 ## 28. Piazza San Marco - Canaletto (Giovanni Antonio Canal) (late 1720s)
 Source: https://www.metmuseum.org/art/collection/search/435839
 
-- [ ] Painted in the late 1720s
-- [ ] Canaletto's real name was Giovanni Antonio Canal
-- [ ] Customers were Grand Tour visitors, especially English
-- [ ] Possible use of a camera obscura is a hypothesis
+- [X] Painted in the late 1720s
+- [X] Canaletto's real name was Giovanni Antonio Canal
+- [X] Customers were Grand Tour visitors, especially English
+- [X] Possible use of a camera obscura is a hypothesis
 
 ## 29. View of Toledo - El Greco (Domenikos Theotokopoulos) (ca. 1599–1600)
 Source: https://www.metmuseum.org/art/collection/search/436575
 
-- [ ] Painted around 1599-1600 in Toledo
-- [ ] El Greco born in Crete, settled in Toledo in 1577
-- [ ] One of only two known landscapes by him
-- [ ] He rearranged buildings such as the cathedral and the Alcázar
+- [X] Painted around 1599-1600 in Toledo
+- [X] El Greco born in Crete, settled in Toledo in 1577
+- [X] One of only two known landscapes by him
+- [X] He rearranged buildings such as the cathedral and the Alcázar
 
 ## 30. Study for "A Sunday on La Grande Jatte" - Georges Seurat (1884)
 Source: https://www.metmuseum.org/art/collection/search/437658
 
-- [ ] Study made in 1884 for the final painting finished in 1886
-- [ ] Final painting is in the Art Institute of Chicago
-- [ ] La Grande Jatte is an island park on the Seine
-- [ ] Seurat made many studies and later developed pointillism
+- [X] Study made in 1884 for the final painting finished in 1886
+- [X] Final painting is in the Art Institute of Chicago
+- [X] La Grande Jatte is an island park on the Seine
+- [X] Seurat made many studies and later developed pointillism
 
 ## 31. A Woman Seated beside a Vase of Flowers (Madame Paul Valpinçon?) - Edgar Degas (1865)
 Source: https://www.metmuseum.org/art/collection/search/436121
 
-- [ ] Painted 1865 at Ménil-Hubert, Normandy, the estate of Paul Valpinçon
-- [ ] The sitter identification is uncertain (question mark in the title)
-- [ ] Bouquet dominates, woman at the edge
-- [ ] Influence of photography and Japanese prints
+- [X] Painted 1865 at Ménil-Hubert, Normandy, the estate of Paul Valpinçon
+- [X] The sitter identification is uncertain (question mark in the title)
+- [X] Bouquet dominates, woman at the edge
+- [X] Influence of photography and Japanese prints
 
 ## 32. Portrait of a Woman with a Man at a Casement - Fra Filippo Lippi (ca. 1440)
 Source: https://www.metmuseum.org/art/collection/search/436896
 
-- [ ] Painted around 1440 in Florence
-- [ ] Often called the earliest Italian double portrait
-- [ ] The word lealtà embroidered on the sleeve
-- [ ] Sitters not securely identified; Lippi was a Carmelite friar
+- [X] Painted around 1440 in Florence
+- [X] Often called the earliest Italian double portrait
+- [X] The word lealtà embroidered on the sleeve
+- [X] Sitters not securely identified; Lippi was a Carmelite friar
 
 ## 33. Lute Player - Valentin de Boulogne (ca. 1625–26)
 Source: https://www.metmuseum.org/art/collection/search/439933
 
-- [ ] Painted around 1625-26 in Rome
-- [ ] Valentin was French and belonged to the Caravaggisti
-- [ ] Typical subjects: musicians, card players, fortune-tellers
-- [ ] Worked for the Barberini family
+- [X] Painted around 1625-26 in Rome
+- [X] Valentin was French and belonged to the Caravaggisti
+- [X] Typical subjects: musicians, card players, fortune-tellers
+- [X] Worked for the Barberini family
 
 ## 34. Elizabeth Farren (born about 1759, died 1829), Later Countess of Derby - Sir Thomas Lawrence (1790)
 Source: https://www.metmuseum.org/art/collection/search/436851
 
-- [ ] Painted 1790 when Lawrence was 21
-- [ ] Exhibited at the Royal Academy
-- [ ] Farren married the Earl of Derby in 1797
-- [ ] Description of her clothing
+- [X] Painted 1790 when Lawrence was 21
+- [X] Exhibited at the Royal Academy
+- [X] Farren married the Earl of Derby in 1797
+- [X] Description of her clothing
 
 ## 35. Virgin and Child - Bartolomé Estebán Murillo (1670s)
 Source: https://www.metmuseum.org/art/collection/search/437175
 
-- [ ] Painted in the 1670s in Seville
-- [ ] Murillo was the leading painter in Seville
-- [ ] Style: soft, tender Madonnas
-- [ ] Popularity in the 18th and 19th centuries
+- [X] Painted in the 1670s in Seville
+- [X] Murillo was the leading painter in Seville
+- [X] Style: soft, tender Madonnas
+- [X] Popularity in the 18th and 19th centuries
 
 ## 36. Merry Company on a Terrace - Jan Steen (ca. 1670)
 Source: https://www.metmuseum.org/art/collection/search/437749
 
-- [ ] Painted around 1670
-- [ ] Steen was from Leiden
-- [ ] He ran a brewery in Delft and an inn in Leiden
-- [ ] The expression a Jan Steen household
+- [X] Painted around 1670
+- [X] Steen was from Leiden
+- [X] He ran a brewery in Delft and an inn in Leiden
+- [X] The expression a Jan Steen household
 
 ## 37. Young Ladies of the Village - Gustave Courbet (1851–52)
 Source: https://www.metmuseum.org/art/collection/search/438820
 
-- [ ] Painted 1851-52, shown at the Salon of 1852
-- [ ] Set in the Ornans area, Courbet's home region
-- [ ] The three women are Courbet's sisters
-- [ ] Large scale normally used for history painting
+- [X] Painted 1851-52, shown at the Salon of 1852
+- [X] Set in the Ornans area, Courbet's home region
+- [X] The three women are Courbet's sisters
+- [X] Large scale normally used for history painting
 
 ## 38. The Third-Class Carriage - Honoré Daumier (1864)
 Source: https://www.metmuseum.org/art/collection/search/436095
